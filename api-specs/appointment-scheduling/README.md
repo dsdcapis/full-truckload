@@ -15,12 +15,12 @@ It was moved here from [freightapis/ssc](https://github.com/freightapis/ssc) so 
 
 ## Product Requirements
 
-The PRDs for this standard are in [`api-prds/`](../../api-prds/):
+The PRDs for this standard are in [`api-prds/appointment-scheduling/`](../../api-prds/appointment-scheduling/):
 
 | PRD | Matches spec |
 |---|---|
-| `API Product Requirements - Appointments v1.0.pdf` | `v1.0` (1.0.2) |
-| `API Product Requirements - Appointments v1.1.pdf` | `v1.1` (1.1.1) |
+| `API Product Requirements - Appointment Scheduling v1.0.pdf` | `v1.0` (1.0.2) |
+| `API Product Requirements - Appointment Scheduling v1.1.pdf` | `v1.1` (1.1.1) |
 
 ## License
 
